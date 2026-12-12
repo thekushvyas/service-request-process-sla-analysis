@@ -64,7 +64,7 @@ The full process assessment covers the as-is map, pain points, requirements, KPI
 
 **Validation with Little's law** (open cases = arrivals per day × days open): NYPD 1,635 predicted vs 1,629 observed; DSNY 9,409 vs 9,498. The gap for long-cycle agencies (DPR, DOT) shows the backlog was still growing, i.e. the process was not in steady state.
 
-**Interactive process map:** `dashboard.html` (Sankey: intake channel → agency → outcome, plus the KPI table).
+**Interactive process map:** [live dashboard](https://thekushvyas.github.io/service-request-process-sla-analysis/dashboard.html) (`dashboard.html`) (Sankey: intake channel → agency → outcome, plus the KPI table).
 
 ## Method
 
