@@ -1,0 +1,1499 @@
+{
+ "agency_outcome": [
+  {
+   "agency": "DCA",
+   "outcome": "Info or admin close",
+   "n": 4041,
+   "med": 10516.933333333332,
+   "p90": 12823.133333333333,
+   "hrs": 34238193
+  },
+  {
+   "agency": "DCA",
+   "outcome": "Wrong agency",
+   "n": 3678,
+   "med": 30.966666666666665,
+   "p90": 82.91666666666667,
+   "hrs": 269838
+  },
+  {
+   "agency": "DCA",
+   "outcome": "Duplicate",
+   "n": 3389,
+   "med": 29.65,
+   "p90": 74.71666666666667,
+   "hrs": 199918
+  },
+  {
+   "agency": "DCA",
+   "outcome": "Action taken",
+   "n": 3155,
+   "med": 370.93333333333334,
+   "p90": 375.15,
+   "hrs": 1169699
+  },
+  {
+   "agency": "DCA",
+   "outcome": "Incomplete request",
+   "n": 613,
+   "med": 29.016666666666666,
+   "p90": 85.05,
+   "hrs": 42679
+  },
+  {
+   "agency": "DCAS",
+   "outcome": "Info or admin close",
+   "n": 398,
+   "med": null,
+   "p90": null,
+   "hrs": null
+  },
+  {
+   "agency": "DEP",
+   "outcome": "Info or admin close",
+   "n": 63871,
+   "med": 13.983333333333333,
+   "p90": 261.6666666666667,
+   "hrs": 11508175
+  },
+  {
+   "agency": "DEP",
+   "outcome": "No issue found",
+   "n": 54858,
+   "med": 48.63333333333333,
+   "p90": 174.13333333333333,
+   "hrs": 5376922
+  },
+  {
+   "agency": "DEP",
+   "outcome": "Duplicate",
+   "n": 29583,
+   "med": 4.016666666666667,
+   "p90": 73.05,
+   "hrs": 952449
+  },
+  {
+   "agency": "DEP",
+   "outcome": "Action taken",
+   "n": 6403,
+   "med": 75.4,
+   "p90": 673.2,
+   "hrs": 2413517
+  },
+  {
+   "agency": "DEP",
+   "outcome": "No outcome recorded",
+   "n": 824,
+   "med": 1.2666666666666666,
+   "p90": 617.6666666666666,
+   "hrs": 242764
+  },
+  {
+   "agency": "DEP",
+   "outcome": "Wrong agency",
+   "n": 465,
+   "med": 2.8833333333333333,
+   "p90": 355.43333333333334,
+   "hrs": 119774
+  },
+  {
+   "agency": "DFTA",
+   "outcome": "Info or admin close",
+   "n": 3573,
+   "med": 265.9166666666667,
+   "p90": 362.51666666666665,
+   "hrs": 878109
+  },
+  {
+   "agency": "DHS",
+   "outcome": "Info or admin close",
+   "n": 12481,
+   "med": 1.05,
+   "p90": 134.63333333333333,
+   "hrs": 2716443
+  },
+  {
+   "agency": "DHS",
+   "outcome": "No issue found",
+   "n": 7585,
+   "med": 1.9,
+   "p90": 11.133333333333333,
+   "hrs": 431468
+  },
+  {
+   "agency": "DHS",
+   "outcome": "Wrong agency",
+   "n": 951,
+   "med": 0.13333333333333333,
+   "p90": 1.9166666666666667,
+   "hrs": 5818
+  },
+  {
+   "agency": "DOB",
+   "outcome": "No issue found",
+   "n": 40984,
+   "med": 134.13333333333333,
+   "p90": 1565.9166666666667,
+   "hrs": 28002259
+  },
+  {
+   "agency": "DOB",
+   "outcome": "Action taken",
+   "n": 24900,
+   "med": 319.45,
+   "p90": 2980.0666666666666,
+   "hrs": 31214633
+  },
+  {
+   "agency": "DOB",
+   "outcome": "Info or admin close",
+   "n": 19286,
+   "med": 32.25,
+   "p90": 1685.9666666666667,
+   "hrs": 13025566
+  },
+  {
+   "agency": "DOB",
+   "outcome": "No access",
+   "n": 15750,
+   "med": 826.7833333333333,
+   "p90": 3486.366666666667,
+   "hrs": 22033662
+  },
+  {
+   "agency": "DOB",
+   "outcome": "Duplicate",
+   "n": 9632,
+   "med": 253.48333333333332,
+   "p90": 1208.7666666666667,
+   "hrs": 4648918
+  },
+  {
+   "agency": "DOB",
+   "outcome": "No outcome recorded",
+   "n": 3656,
+   "med": 5797.05,
+   "p90": 19976.566666666666,
+   "hrs": 28834354
+  },
+  {
+   "agency": "DOE",
+   "outcome": "Action taken",
+   "n": 1304,
+   "med": 264.9166666666667,
+   "p90": 3001.05,
+   "hrs": 1246778
+  },
+  {
+   "agency": "DOF",
+   "outcome": "Info or admin close",
+   "n": 21073,
+   "med": 96.26666666666667,
+   "p90": 580.0833333333334,
+   "hrs": 4803575
+  },
+  {
+   "agency": "DOF",
+   "outcome": "Action taken",
+   "n": 594,
+   "med": 115.91666666666667,
+   "p90": 1550.75,
+   "hrs": 345113
+  },
+  {
+   "agency": "DOF",
+   "outcome": "Gone or self-resolved",
+   "n": 269,
+   "med": 99.08333333333333,
+   "p90": 1485.6333333333334,
+   "hrs": 109567
+  },
+  {
+   "agency": "DOHMH",
+   "outcome": "Info or admin close",
+   "n": 27193,
+   "med": 88.61666666666666,
+   "p90": 1941.4166666666667,
+   "hrs": 10307225
+  },
+  {
+   "agency": "DOHMH",
+   "outcome": "No outcome recorded",
+   "n": 19474,
+   "med": 423.5833333333333,
+   "p90": 1418.55,
+   "hrs": 11074046
+  },
+  {
+   "agency": "DOHMH",
+   "outcome": "Action taken",
+   "n": 16883,
+   "med": 2055.116666666667,
+   "p90": 3170.383333333333,
+   "hrs": 20434683
+  },
+  {
+   "agency": "DOHMH",
+   "outcome": "No issue found",
+   "n": 407,
+   "med": 446.76666666666665,
+   "p90": 2039.0166666666667,
+   "hrs": 347936
+  },
+  {
+   "agency": "DOHMH",
+   "outcome": "No access",
+   "n": 285,
+   "med": 396.65,
+   "p90": 1439.1333333333334,
+   "hrs": 162253
+  },
+  {
+   "agency": "DOITT",
+   "outcome": "Info or admin close",
+   "n": 211,
+   "med": 384.15,
+   "p90": 719.7666666666667,
+   "hrs": 151617
+  },
+  {
+   "agency": "DOT",
+   "outcome": "Info or admin close",
+   "n": 176604,
+   "med": 25.683333333333334,
+   "p90": 577.4333333333333,
+   "hrs": 49922926
+  },
+  {
+   "agency": "DOT",
+   "outcome": "Action taken",
+   "n": 64784,
+   "med": 53.083333333333336,
+   "p90": 408.95,
+   "hrs": 21368471
+  },
+  {
+   "agency": "DOT",
+   "outcome": "No issue found",
+   "n": 18961,
+   "med": 115.76666666666667,
+   "p90": 449.3333333333333,
+   "hrs": 4096243
+  },
+  {
+   "agency": "DOT",
+   "outcome": "Incomplete request",
+   "n": 11743,
+   "med": 2578.516666666667,
+   "p90": 2990.383333333333,
+   "hrs": 26261672
+  },
+  {
+   "agency": "DOT",
+   "outcome": "Duplicate",
+   "n": 5374,
+   "med": 0,
+   "p90": 0,
+   "hrs": 11955
+  },
+  {
+   "agency": "DOT",
+   "outcome": "Wrong agency",
+   "n": 4430,
+   "med": 78.06666666666666,
+   "p90": 703.25,
+   "hrs": 1414685
+  },
+  {
+   "agency": "DPR",
+   "outcome": "Info or admin close",
+   "n": 53983,
+   "med": 314.1333333333333,
+   "p90": 6916.05,
+   "hrs": 82333266
+  },
+  {
+   "agency": "DPR",
+   "outcome": "Action taken",
+   "n": 29880,
+   "med": 639.6333333333333,
+   "p90": 6695.566666666667,
+   "hrs": 71400385
+  },
+  {
+   "agency": "DPR",
+   "outcome": "Wrong agency",
+   "n": 9760,
+   "med": 48.56666666666667,
+   "p90": 1660.0333333333333,
+   "hrs": 2481770
+  },
+  {
+   "agency": "DPR",
+   "outcome": "No issue found",
+   "n": 7228,
+   "med": 391.1166666666667,
+   "p90": 3361.2833333333333,
+   "hrs": 9524938
+  },
+  {
+   "agency": "DPR",
+   "outcome": "No outcome recorded",
+   "n": 2035,
+   "med": 3.183333333333333,
+   "p90": 9495.75,
+   "hrs": 9499
+  },
+  {
+   "agency": "DSNY",
+   "outcome": "No outcome recorded",
+   "n": 102007,
+   "med": 73.05,
+   "p90": 172.98333333333332,
+   "hrs": 9073651
+  },
+  {
+   "agency": "DSNY",
+   "outcome": "Action taken",
+   "n": 79770,
+   "med": 47.88333333333333,
+   "p90": 2819.7,
+   "hrs": 52192054
+  },
+  {
+   "agency": "DSNY",
+   "outcome": "No issue found",
+   "n": 68473,
+   "med": 46.25,
+   "p90": 142.05,
+   "hrs": 4593095
+  },
+  {
+   "agency": "DSNY",
+   "outcome": "Info or admin close",
+   "n": 22644,
+   "med": 69.73333333333333,
+   "p90": 2624.9166666666665,
+   "hrs": 15770226
+  },
+  {
+   "agency": "DSNY",
+   "outcome": "Wrong agency",
+   "n": 257,
+   "med": 45.18333333333333,
+   "p90": 194.75,
+   "hrs": 77106
+  },
+  {
+   "agency": "EDC",
+   "outcome": "No outcome recorded",
+   "n": 2100,
+   "med": 0,
+   "p90": 0,
+   "hrs": 4
+  },
+  {
+   "agency": "EDC",
+   "outcome": "Info or admin close",
+   "n": 1079,
+   "med": 13845.583333333334,
+   "p90": 14902.433333333332,
+   "hrs": 13319955
+  },
+  {
+   "agency": "HPD",
+   "outcome": "No issue found",
+   "n": 113034,
+   "med": 166.71666666666667,
+   "p90": 746.5333333333333,
+   "hrs": 36644104
+  },
+  {
+   "agency": "HPD",
+   "outcome": "No access",
+   "n": 86843,
+   "med": 354.6166666666667,
+   "p90": 838.5,
+   "hrs": 35840345
+  },
+  {
+   "agency": "HPD",
+   "outcome": "Action taken",
+   "n": 71324,
+   "med": 166.55,
+   "p90": 586.65,
+   "hrs": 19775557
+  },
+  {
+   "agency": "HPD",
+   "outcome": "Gone or self-resolved",
+   "n": 69889,
+   "med": 50.11666666666667,
+   "p90": 108.75,
+   "hrs": 5850474
+  },
+  {
+   "agency": "HPD",
+   "outcome": "Info or admin close",
+   "n": 53115,
+   "med": 33.93333333333333,
+   "p90": 121.05,
+   "hrs": 4475940
+  },
+  {
+   "agency": "HPD",
+   "outcome": "Duplicate",
+   "n": 48735,
+   "med": 45.75,
+   "p90": 102.81666666666666,
+   "hrs": 3514581
+  },
+  {
+   "agency": "HPD",
+   "outcome": "No outcome recorded",
+   "n": 6910,
+   "med": 452.8666666666667,
+   "p90": 765.6166666666667,
+   "hrs": 3622232
+  },
+  {
+   "agency": "HRA",
+   "outcome": "Info or admin close",
+   "n": 4555,
+   "med": 0,
+   "p90": 0.05,
+   "hrs": 61
+  },
+  {
+   "agency": "NYPD",
+   "outcome": "No issue found",
+   "n": 424806,
+   "med": 3.183333333333333,
+   "p90": 11.216666666666667,
+   "hrs": 2994253
+  },
+  {
+   "agency": "NYPD",
+   "outcome": "Action taken",
+   "n": 213809,
+   "med": 2.3333333333333335,
+   "p90": 8.366666666666667,
+   "hrs": 1977137
+  },
+  {
+   "agency": "NYPD",
+   "outcome": "Gone or self-resolved",
+   "n": 117429,
+   "med": 4.133333333333334,
+   "p90": 13.933333333333334,
+   "hrs": 1048762
+  },
+  {
+   "agency": "NYPD",
+   "outcome": "Info or admin close",
+   "n": 44880,
+   "med": 2.533333333333333,
+   "p90": 16.316666666666666,
+   "hrs": 7228749
+  },
+  {
+   "agency": "NYPD",
+   "outcome": "Incomplete request",
+   "n": 15847,
+   "med": 1.9,
+   "p90": 11.6,
+   "hrs": 88561
+  },
+  {
+   "agency": "NYPD",
+   "outcome": "No access",
+   "n": 14596,
+   "med": 2.9833333333333334,
+   "p90": 7.85,
+   "hrs": 80257
+  },
+  {
+   "agency": "NYPD",
+   "outcome": "Wrong agency",
+   "n": 9409,
+   "med": 2.0166666666666666,
+   "p90": 15.433333333333334,
+   "hrs": 610241
+  },
+  {
+   "agency": "TLC",
+   "outcome": "Info or admin close",
+   "n": 35636,
+   "med": 1307.6,
+   "p90": 2759.0833333333335,
+   "hrs": 34087863
+  },
+  {
+   "agency": "TLC",
+   "outcome": "Action taken",
+   "n": 1707,
+   "med": 2355.0666666666666,
+   "p90": 3671.55,
+   "hrs": 975177
+  },
+  {
+   "agency": "TLC",
+   "outcome": "No issue found",
+   "n": 1040,
+   "med": 983.95,
+   "p90": 1929.2,
+   "hrs": 1114393
+  },
+  {
+   "agency": "TLC",
+   "outcome": "No outcome recorded",
+   "n": 486,
+   "med": 1796.6,
+   "p90": 2267.983333333333,
+   "hrs": 18855
+  },
+  {
+   "agency": "TLC",
+   "outcome": "Duplicate",
+   "n": 393,
+   "med": 1316.9166666666667,
+   "p90": 2876.55,
+   "hrs": 551727
+  }
+ ],
+ "agency": [
+  {
+   "agency": "NYPD",
+   "n": 840891,
+   "closed": 840782,
+   "med": 2.9833333333333334,
+   "p90": 11.183333333333334,
+   "mean_h": 16.7,
+   "due_n": 395612,
+   "due_met": 347795,
+   "channels": "UNKNOWN,PHONE,ONLINE,MOBILE"
+  },
+  {
+   "agency": "HPD",
+   "n": 449850,
+   "closed": 449102,
+   "med": 94.98333333333333,
+   "p90": 572.3333333333334,
+   "mean_h": 244.3,
+   "due_n": 1226,
+   "due_met": 255,
+   "channels": "MOBILE,PHONE,ONLINE"
+  },
+  {
+   "agency": "DOT",
+   "n": 282020,
+   "closed": 263896,
+   "med": 46.8,
+   "p90": 749.5666666666667,
+   "mean_h": 390.1,
+   "due_n": 51747,
+   "due_met": 46987,
+   "channels": "ONLINE,PHONE,MOBILE,OTHER,UNKNOWN"
+  },
+  {
+   "agency": "DSNY",
+   "n": 273151,
+   "closed": 266508,
+   "med": 54.56666666666667,
+   "p90": 290.31666666666666,
+   "mean_h": 306.2,
+   "due_n": 16552,
+   "due_met": 178,
+   "channels": "UNKNOWN,MOBILE,PHONE,ONLINE"
+  },
+  {
+   "agency": "DEP",
+   "n": 156073,
+   "closed": 154010,
+   "med": 21.833333333333332,
+   "p90": 187.71666666666667,
+   "mean_h": 133.9,
+   "due_n": 0,
+   "due_met": 0,
+   "channels": "PHONE,OTHER,MOBILE,UNKNOWN,ONLINE"
+  },
+  {
+   "agency": "DOB",
+   "n": 114208,
+   "closed": 111930,
+   "med": 216.38333333333333,
+   "p90": 2673.133333333333,
+   "mean_h": 1118.9,
+   "due_n": 0,
+   "due_met": 0,
+   "channels": "ONLINE,PHONE,UNKNOWN"
+  },
+  {
+   "agency": "DPR",
+   "n": 102886,
+   "closed": 82481,
+   "med": 366,
+   "p90": 6030.266666666666,
+   "mean_h": 2004.9,
+   "due_n": 36451,
+   "due_met": 23388,
+   "channels": "PHONE,UNKNOWN,MOBILE,OTHER,ONLINE"
+  },
+  {
+   "agency": "DOHMH",
+   "n": 64418,
+   "closed": 48963,
+   "med": 332.96666666666664,
+   "p90": 2423.4,
+   "mean_h": 865.2,
+   "due_n": 26037,
+   "due_met": 14405,
+   "channels": "ONLINE,UNKNOWN,OTHER,PHONE,MOBILE"
+  },
+  {
+   "agency": "TLC",
+   "n": 39271,
+   "closed": 27897,
+   "med": 1310.3,
+   "p90": 2777.983333333333,
+   "mean_h": 1315.3,
+   "due_n": 10856,
+   "due_met": 2152,
+   "channels": "MOBILE,PHONE,OTHER,ONLINE,UNKNOWN"
+  },
+  {
+   "agency": "DOF",
+   "n": 21936,
+   "closed": 21936,
+   "med": 96.93333333333334,
+   "p90": 621.9,
+   "mean_h": 239.7,
+   "due_n": 21540,
+   "due_met": 14665,
+   "channels": "PHONE,UNKNOWN"
+  },
+  {
+   "agency": "DHS",
+   "n": 21063,
+   "closed": 21048,
+   "med": 1.3333333333333333,
+   "p90": 14.65,
+   "mean_h": 156.3,
+   "due_n": 7606,
+   "due_met": 2998,
+   "channels": "ONLINE,PHONE,MOBILE"
+  },
+  {
+   "agency": "DCA",
+   "n": 14923,
+   "closed": 14845,
+   "med": 72.93333333333334,
+   "p90": 11283.183333333332,
+   "mean_h": 2422.3,
+   "due_n": 7660,
+   "due_met": 7312,
+   "channels": "ONLINE,UNKNOWN,PHONE"
+  },
+  {
+   "agency": "HRA",
+   "n": 4555,
+   "closed": 4555,
+   "med": 0,
+   "p90": 0.05,
+   "mean_h": 0,
+   "due_n": 0,
+   "due_met": 0,
+   "channels": "ONLINE"
+  },
+  {
+   "agency": "DFTA",
+   "n": 3614,
+   "closed": 3614,
+   "med": 265.35,
+   "p90": 362.7,
+   "mean_h": 249.4,
+   "due_n": 3494,
+   "due_met": 2747,
+   "channels": "ONLINE,PHONE"
+  },
+  {
+   "agency": "EDC",
+   "n": 3332,
+   "closed": 3332,
+   "med": 0,
+   "p90": 14353.316666666668,
+   "mean_h": 4021.5,
+   "due_n": 843,
+   "due_met": 54,
+   "channels": "PHONE,ONLINE"
+  },
+  {
+   "agency": "DOE",
+   "n": 1529,
+   "closed": 1456,
+   "med": 237.28333333333333,
+   "p90": 2951.85,
+   "mean_h": 924.5,
+   "due_n": 758,
+   "due_met": 355,
+   "channels": "PHONE,OTHER,ONLINE"
+  }
+ ],
+ "complaint": [
+  {
+   "complaint_type": "Noise - Residential",
+   "agency": "NYPD",
+   "n": 232853,
+   "med": 2.8333333333333335,
+   "p90": 9.616666666666667,
+   "dup": 0,
+   "inc": 3930,
+   "wrong": 2246,
+   "noacc": 12933,
+   "gone": 4301,
+   "noissue": 141889,
+   "action": 54902,
+   "due_n": 114534,
+   "due_met": 103524
+  },
+  {
+   "complaint_type": "HEAT/HOT WATER",
+   "agency": "HPD",
+   "n": 209833,
+   "med": 46.2,
+   "p90": 98.06666666666666,
+   "dup": 45765,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 30872,
+   "gone": 63725,
+   "noissue": 18126,
+   "action": 6670,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Illegal Parking",
+   "agency": "NYPD",
+   "n": 198346,
+   "med": 3.2,
+   "p90": 11.433333333333334,
+   "dup": 0,
+   "inc": 3057,
+   "wrong": 1940,
+   "noacc": 148,
+   "gone": 47560,
+   "noissue": 87503,
+   "action": 49830,
+   "due_n": 91180,
+   "due_met": 79049
+  },
+  {
+   "complaint_type": "Blocked Driveway",
+   "agency": "NYPD",
+   "n": 137736,
+   "med": 3.716666666666667,
+   "p90": 13.633333333333333,
+   "dup": 0,
+   "inc": 3369,
+   "wrong": 1096,
+   "noacc": 82,
+   "gone": 42753,
+   "noissue": 45513,
+   "action": 39065,
+   "due_n": 66395,
+   "due_met": 55395
+  },
+  {
+   "complaint_type": "Request Large Bulky Item Collection",
+   "agency": "DSNY",
+   "n": 99538,
+   "med": 73.11666666666666,
+   "p90": 172.86666666666667,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 0,
+   "action": 0,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Noise - Street/Sidewalk",
+   "agency": "NYPD",
+   "n": 97915,
+   "med": 2.5,
+   "p90": 9.583333333333334,
+   "dup": 0,
+   "inc": 1576,
+   "wrong": 334,
+   "noacc": 396,
+   "gone": 7898,
+   "noissue": 57688,
+   "action": 25794,
+   "due_n": 40005,
+   "due_met": 36562
+  },
+  {
+   "complaint_type": "Street Condition",
+   "agency": "DOT",
+   "n": 88460,
+   "med": 40.083333333333336,
+   "p90": 285.68333333333334,
+   "dup": 5374,
+   "inc": 222,
+   "wrong": 708,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 10085,
+   "action": 47566,
+   "due_n": 16562,
+   "due_met": 14126
+  },
+  {
+   "complaint_type": "Street Light Condition",
+   "agency": "DOT",
+   "n": 68211,
+   "med": 0,
+   "p90": 670.4666666666667,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 0,
+   "action": 0,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "UNSANITARY CONDITION",
+   "agency": "HPD",
+   "n": 53739,
+   "med": 306.9,
+   "p90": 938.25,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 13710,
+   "gone": 1073,
+   "noissue": 22835,
+   "action": 14979,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Noise",
+   "agency": "DEP",
+   "n": 52656,
+   "med": 49.483333333333334,
+   "p90": 171.58333333333334,
+   "dup": 12565,
+   "inc": 0,
+   "wrong": 1,
+   "noacc": 4,
+   "gone": 0,
+   "noissue": 31350,
+   "action": 903,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Water System",
+   "agency": "DEP",
+   "n": 49759,
+   "med": 7.466666666666667,
+   "p90": 247.6,
+   "dup": 15838,
+   "inc": 0,
+   "wrong": 101,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 11721,
+   "action": 1115,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "General Construction/Plumbing",
+   "agency": "DOB",
+   "n": 43768,
+   "med": 107.83333333333333,
+   "p90": 1661.4333333333334,
+   "dup": 2257,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 5154,
+   "gone": 0,
+   "noissue": 20758,
+   "action": 9138,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Noise - Vehicle",
+   "agency": "NYPD",
+   "n": 43077,
+   "med": 1.9833333333333334,
+   "p90": 8.4,
+   "dup": 0,
+   "inc": 1947,
+   "wrong": 202,
+   "noacc": 55,
+   "gone": 6416,
+   "noissue": 26084,
+   "action": 6565,
+   "due_n": 21527,
+   "due_met": 19982
+  },
+  {
+   "complaint_type": "Sidewalk Condition",
+   "agency": "DOT",
+   "n": 42597,
+   "med": 477.1333333333333,
+   "p90": 2781.5833333333335,
+   "dup": 0,
+   "inc": 10711,
+   "wrong": 1200,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 3520,
+   "action": 2027,
+   "due_n": 14992,
+   "due_met": 14188
+  },
+  {
+   "complaint_type": "Noise - Commercial",
+   "agency": "NYPD",
+   "n": 40493,
+   "med": 2.283333333333333,
+   "p90": 7.866666666666666,
+   "dup": 0,
+   "inc": 573,
+   "wrong": 229,
+   "noacc": 329,
+   "gone": 1100,
+   "noissue": 26127,
+   "action": 10804,
+   "due_n": 22466,
+   "due_met": 21018
+  },
+  {
+   "complaint_type": "Traffic Signal Condition",
+   "agency": "DOT",
+   "n": 39942,
+   "med": 1.9,
+   "p90": 137.98333333333332,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 0,
+   "action": 0,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Missed Collection (All Materials)",
+   "agency": "DSNY",
+   "n": 37095,
+   "med": 48.85,
+   "p90": 145.05,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 196,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 32210,
+   "action": 3492,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "PLUMBING",
+   "agency": "HPD",
+   "n": 33992,
+   "med": 246.05,
+   "p90": 770.15,
+   "dup": 1106,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 7890,
+   "gone": 1546,
+   "noissue": 15471,
+   "action": 6992,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "PAINT/PLASTER",
+   "agency": "HPD",
+   "n": 32997,
+   "med": 240.11666666666667,
+   "p90": 743.6,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 7672,
+   "gone": 565,
+   "noissue": 10808,
+   "action": 12285,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Derelict Vehicles",
+   "agency": "DSNY",
+   "n": 32836,
+   "med": 24,
+   "p90": 72,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 1,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 0,
+   "action": 29479,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Rodent",
+   "agency": "DOHMH",
+   "n": 31645,
+   "med": 360,
+   "p90": 2543.35,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 1,
+   "noacc": 192,
+   "gone": 0,
+   "noissue": 0,
+   "action": 6819,
+   "due_n": 15727,
+   "due_met": 8779
+  },
+  {
+   "complaint_type": "Dirty Conditions",
+   "agency": "DSNY",
+   "n": 28711,
+   "med": 44.1,
+   "p90": 137.58333333333334,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 7,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 22378,
+   "action": 3544,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Sewer",
+   "agency": "DEP",
+   "n": 28052,
+   "med": 5.1,
+   "p90": 283.71666666666664,
+   "dup": 51,
+   "inc": 0,
+   "wrong": 348,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 4356,
+   "action": 2713,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Damaged Tree",
+   "agency": "DPR",
+   "n": 26283,
+   "med": 261.76666666666665,
+   "p90": 4071.8166666666666,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 1459,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 5058,
+   "action": 11442,
+   "due_n": 9157,
+   "due_met": 5676
+  },
+  {
+   "complaint_type": "Abandoned Vehicle",
+   "agency": "NYPD",
+   "n": 24179,
+   "med": 4.766666666666667,
+   "p90": 27.516666666666666,
+   "dup": 0,
+   "inc": 280,
+   "wrong": 1661,
+   "noacc": 12,
+   "gone": 1137,
+   "noissue": 7995,
+   "action": 8384,
+   "due_n": 2407,
+   "due_met": 1754
+  },
+  {
+   "complaint_type": "DOOR/WINDOW",
+   "agency": "HPD",
+   "n": 23507,
+   "med": 284.6666666666667,
+   "p90": 837.4666666666667,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 5725,
+   "gone": 536,
+   "noissue": 9488,
+   "action": 7239,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "WATER LEAK",
+   "agency": "HPD",
+   "n": 23294,
+   "med": 302.71666666666664,
+   "p90": 906.0333333333333,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 0,
+   "noacc": 6445,
+   "gone": 683,
+   "noissue": 8053,
+   "action": 7321,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Graffiti",
+   "agency": "DSNY",
+   "n": 22817,
+   "med": 2990.383333333333,
+   "p90": 4624.55,
+   "dup": 0,
+   "inc": 1,
+   "wrong": 33,
+   "noacc": 4,
+   "gone": 31,
+   "noissue": 247,
+   "action": 17067,
+   "due_n": 16643,
+   "due_met": 247
+  },
+  {
+   "complaint_type": "Sanitation Condition",
+   "agency": "DSNY",
+   "n": 21504,
+   "med": 26.433333333333334,
+   "p90": 94.01666666666667,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 31,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 8096,
+   "action": 12004,
+   "due_n": 0,
+   "due_met": 0
+  },
+  {
+   "complaint_type": "Homeless Person Assistance",
+   "agency": "DHS",
+   "n": 21063,
+   "med": 1.3333333333333333,
+   "p90": 14.683333333333334,
+   "dup": 0,
+   "inc": 0,
+   "wrong": 951,
+   "noacc": 0,
+   "gone": 0,
+   "noissue": 7585,
+   "action": 0,
+   "due_n": 7606,
+   "due_met": 2998
+  }
+ ],
+ "channel_outcome": [
+  {
+   "channel": "MOBILE",
+   "outcome": "No issue found",
+   "n": 133049,
+   "med": 3.2666666666666666
+  },
+  {
+   "channel": "MOBILE",
+   "outcome": "Action taken",
+   "n": 82216,
+   "med": 3.1333333333333333
+  },
+  {
+   "channel": "MOBILE",
+   "outcome": "Info or admin close",
+   "n": 56021,
+   "med": 16.583333333333332
+  },
+  {
+   "channel": "MOBILE",
+   "outcome": "Gone or self-resolved",
+   "n": 45987,
+   "med": 5.733333333333333
+  },
+  {
+   "channel": "MOBILE",
+   "outcome": "Incomplete request",
+   "n": 14959,
+   "med": 2357.75
+  },
+  {
+   "channel": "MOBILE",
+   "outcome": "Duplicate",
+   "n": 13492,
+   "med": 44.13333333333333
+  },
+  {
+   "channel": "MOBILE",
+   "outcome": "No access",
+   "n": 6983,
+   "med": 9.633333333333333
+  },
+  {
+   "channel": "MOBILE",
+   "outcome": "Wrong agency",
+   "n": 5355,
+   "med": 3.65
+  },
+  {
+   "channel": "MOBILE",
+   "outcome": "No outcome recorded",
+   "n": 4884,
+   "med": 461.45
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "No issue found",
+   "n": 208232,
+   "med": 6.016666666666667
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "Action taken",
+   "n": 109636,
+   "med": 6.25
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "Info or admin close",
+   "n": 98462,
+   "med": 31.483333333333334
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "Gone or self-resolved",
+   "n": 49170,
+   "med": 9.133333333333333
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "No access",
+   "n": 30028,
+   "med": 334.25
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "Duplicate",
+   "n": 23865,
+   "med": 38.78333333333333
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "No outcome recorded",
+   "n": 8690,
+   "med": 244.16666666666666
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "Wrong agency",
+   "n": 5592,
+   "med": 17.583333333333332
+  },
+  {
+   "channel": "ONLINE",
+   "outcome": "Incomplete request",
+   "n": 5225,
+   "med": 1.3333333333333333
+  },
+  {
+   "channel": "OTHER",
+   "outcome": "Info or admin close",
+   "n": 5724,
+   "med": 90.01666666666667
+  },
+  {
+   "channel": "OTHER",
+   "outcome": "No issue found",
+   "n": 1138,
+   "med": 23.866666666666667
+  },
+  {
+   "channel": "OTHER",
+   "outcome": "Action taken",
+   "n": 858,
+   "med": 117.61666666666666
+  },
+  {
+   "channel": "OTHER",
+   "outcome": "Wrong agency",
+   "n": 342,
+   "med": 21.883333333333333
+  },
+  {
+   "channel": "OTHER",
+   "outcome": "Duplicate",
+   "n": 319,
+   "med": 0.2833333333333333
+  },
+  {
+   "channel": "OTHER",
+   "outcome": "No outcome recorded",
+   "n": 67,
+   "med": 819.0833333333334
+  },
+  {
+   "channel": "OTHER",
+   "outcome": "No access",
+   "n": 2,
+   "med": 0.9
+  },
+  {
+   "channel": "OTHER",
+   "outcome": "Incomplete request",
+   "n": 1,
+   "med": 290.8
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "No issue found",
+   "n": 337762,
+   "med": 13.333333333333334
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "Action taken",
+   "n": 230439,
+   "med": 25.933333333333334
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "Info or admin close",
+   "n": 214788,
+   "med": 55.03333333333333
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "No outcome recorded",
+   "n": 117849,
+   "med": 80.76666666666667
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "Gone or self-resolved",
+   "n": 92451,
+   "med": 11.083333333333334
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "No access",
+   "n": 64759,
+   "med": 333.75
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "Duplicate",
+   "n": 38166,
+   "med": 29.333333333333332
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "Wrong agency",
+   "n": 15229,
+   "med": 18.866666666666667
+  },
+  {
+   "channel": "PHONE",
+   "outcome": "Incomplete request",
+   "n": 8055,
+   "med": 3.3833333333333333
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "Info or admin close",
+   "n": 170255,
+   "med": 7.233333333333333
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "Action taken",
+   "n": 91532,
+   "med": 88.05
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "No issue found",
+   "n": 57216,
+   "med": 94.73333333333333
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "Duplicate",
+   "n": 21265,
+   "med": 10.333333333333334
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "No access",
+   "n": 15771,
+   "med": 825.6666666666666
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "No outcome recorded",
+   "n": 6399,
+   "med": 4785.733333333334
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "Wrong agency",
+   "n": 2910,
+   "med": 44.96666666666667
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "Incomplete request",
+   "n": 26,
+   "med": 164.91666666666666
+  },
+  {
+   "channel": "UNKNOWN",
+   "outcome": "Gone or self-resolved",
+   "n": 2,
+   "med": 0
+  }
+ ],
+ "dq": {
+  "n": 2395171,
+  "no_close": 59789,
+  "close_before_create": 15346,
+  "zero_duration": 69436,
+  "midnight_created": 10931,
+  "closed_pre2019": 137,
+  "not_closed_status": 78297
+ }
+}

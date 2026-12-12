@@ -1,0 +1,212 @@
+{
+  "cases_2019": 2395171,
+  "outcome_mix": {
+    "Action taken": 0.215,
+    "No issue found": 0.3081,
+    "Gone or self-resolved": 0.0784,
+    "No access": 0.0491,
+    "Duplicate": 0.0406,
+    "Wrong agency": 0.0121,
+    "Incomplete request": 0.0118,
+    "Info or admin close": 0.2276,
+    "No outcome recorded": 0.0574
+  },
+  "failure_demand_share": 0.5,
+  "failure_demand_cases": 1196696,
+  "no_outcome_code_share": 0.285,
+  "action_taken_share": 0.215,
+  "data_quality": {
+    "never_closed": 59789,
+    "closed_before_created": 15346,
+    "zero_duration": 69436,
+    "created_exactly_midnight": 10931,
+    "closed_before_2019": 137,
+    "status_not_closed": 78297
+  },
+  "sample_cases": 239887,
+  "sample_check_failure_share": 0.4992,
+  "nypd_response": {
+    "cases_in_model_sample": 79379,
+    "adj_action_rate": {
+      "<1h": 0.3042,
+      "1-2h": 0.3299,
+      "2-4h": 0.2798,
+      "4-8h": 0.205,
+      "8-24h": 0.1467,
+      "24-72h": 0.1526
+    },
+    "adj_gone_rate": {
+      "<1h": 0.0854,
+      "1-2h": 0.1159,
+      "2-4h": 0.1396,
+      "4-8h": 0.1676,
+      "8-24h": 0.1898,
+      "24-72h": 0.1903
+    },
+    "p_value_8_24h_vs_lt1h_action": 3.459638609853543e-182,
+    "cases_responded_after_4h_full_year": 308080,
+    "share_after_4h": 0.3881,
+    "extra_actionable_outcomes_if_under_2h": 41700
+  },
+  "due_date_coverage_by_month": {
+    "1": 8123,
+    "2": 7709,
+    "3": 9179,
+    "4": 10175,
+    "5": 12454,
+    "6": 12372,
+    "7": 137,
+    "8": 80,
+    "9": 51,
+    "10": 150,
+    "11": 76,
+    "12": 404
+  },
+  "sla_model": {
+    "cases_with_due_date_sample": 60012,
+    "breach_rate": 0.2246,
+    "train_cases": 35186,
+    "test_cases": 24826,
+    "test_period": "2019-05-01 to 2019-06-30",
+    "auc_model": 0.8219,
+    "auc_complaint_type_baseline": 0.7134,
+    "top20_capture_model": 0.5456,
+    "top20_capture_baseline": 0.5266,
+    "top5_precision": 0.9654,
+    "test_breach_rate": 0.2449,
+    "capture_model_vs_baseline": {
+      "top5": [
+        0.197,
+        0.1965
+      ],
+      "top10": [
+        0.351,
+        0.3383
+      ],
+      "top20": [
+        0.5456,
+        0.5266
+      ],
+      "top30": [
+        0.6668,
+        0.6016
+      ],
+      "top40": [
+        0.763,
+        0.6584
+      ],
+      "top50": [
+        0.8337,
+        0.7122
+      ]
+    }
+  },
+  "littles_law": [
+    {
+      "agency": "HPD",
+      "arrivals_per_day": 1232,
+      "mean_days_open": 10.05,
+      "littles_law_wip": 12372,
+      "observed_avg_wip_h2": 7898
+    },
+    {
+      "agency": "DOB",
+      "arrivals_per_day": 317,
+      "mean_days_open": 44.61,
+      "littles_law_wip": 14160,
+      "observed_avg_wip_h2": 11837
+    },
+    {
+      "agency": "DPR",
+      "arrivals_per_day": 285,
+      "mean_days_open": 83.92,
+      "littles_law_wip": 23930,
+      "observed_avg_wip_h2": 34345
+    },
+    {
+      "agency": "DOT",
+      "arrivals_per_day": 779,
+      "mean_days_open": 17.09,
+      "littles_law_wip": 13318,
+      "observed_avg_wip_h2": 17012
+    },
+    {
+      "agency": "DSNY",
+      "arrivals_per_day": 749,
+      "mean_days_open": 12.56,
+      "littles_law_wip": 9409,
+      "observed_avg_wip_h2": 9498
+    },
+    {
+      "agency": "NYPD",
+      "arrivals_per_day": 2303,
+      "mean_days_open": 0.71,
+      "littles_law_wip": 1635,
+      "observed_avg_wip_h2": 1629
+    }
+  ],
+  "dpr_wip_peak": 40370,
+  "dpr_wip_dec31": 37300,
+  "hpd_peak_week_arrivals": 23248,
+  "hpd_intake_gap": {
+    "first_day": "2019-06-28",
+    "last_day": "2019-07-31",
+    "days_with_<50_arrivals": 31,
+    "avg_daily_arrivals_apr_jun": 1238,
+    "avg_daily_arrivals_aug_dec": 952
+  },
+  "hpd_spring_week_arrivals_median": 9137,
+  "arrivals_peak_per_hour": 577,
+  "arrivals_low_per_hour": 44,
+  "channel": {
+    "PHONE": {
+      "share_of_cases": 0.4661,
+      "incomplete": 0.0072,
+      "no_outcome_recorded": 0.1056
+    },
+    "ONLINE": {
+      "share_of_cases": 0.2247,
+      "incomplete": 0.0102,
+      "no_outcome_recorded": 0.0176
+    },
+    "MOBILE": {
+      "share_of_cases": 0.1521,
+      "incomplete": 0.0414,
+      "no_outcome_recorded": 0.0146
+    }
+  },
+  "business_case": {
+    "levers": [
+      {
+        "lever": "Duplicate check at intake (same address + type while a case is open)",
+        "addressable_cases": 97106,
+        "assumption": "50-80% caught before a case is created",
+        "avoided_low": 48600,
+        "avoided_high": 77700
+      },
+      {
+        "lever": "Required-field validation on app/web forms",
+        "addressable_cases": 20590,
+        "assumption": "60-90% of incomplete app/web requests fixed at submission",
+        "avoided_low": 12400,
+        "avoided_high": 18500
+      },
+      {
+        "lever": "Routing rules for wrong-agency requests",
+        "addressable_cases": 28950,
+        "assumption": "50-75% routed right the first time",
+        "avoided_low": 14500,
+        "avoided_high": 21700
+      },
+      {
+        "lever": "Pre-visit access confirmation (text/call) for HPD + DOB inspections",
+        "addressable_cases": 102593,
+        "assumption": "20-40% of no-access visits avoided",
+        "avoided_low": 20500,
+        "avoided_high": 41000
+      }
+    ],
+    "total_avoided_low": 96000,
+    "total_avoided_high": 158900
+  }
+}

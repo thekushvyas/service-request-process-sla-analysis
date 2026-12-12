@@ -1,0 +1,5 @@
+lever,addressable_cases,assumption,avoided_low,avoided_high
+Duplicate check at intake (same address + type while a case is open),97106,50-80% caught before a case is created,48600,77700
+Required-field validation on app/web forms,20590,60-90% of incomplete app/web requests fixed at submission,12400,18500
+Routing rules for wrong-agency requests,28950,50-75% routed right the first time,14500,21700
+Pre-visit access confirmation (text/call) for HPD + DOB inspections,102593,20-40% of no-access visits avoided,20500,41000
